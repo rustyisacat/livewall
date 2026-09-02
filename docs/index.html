@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LiveWall — a wallpaper library for Hyprland</title>
-<meta name="description" content="LiveWall: a wallpaper library manager for Hyprland/Caelestia with tags, favorites, search, duplicate detection, and a fast quick-picker — built on caelestia-aw.">
+<title>LiveWall, a wallpaper library for Hyprland</title>
+<meta name="description" content="LiveWall: a wallpaper library manager for Hyprland/Caelestia with tags, favorites, search, duplicate detection, and a fast quick-picker, built on caelestia-aw.">
 <style>
   :root {
     --bg: #08070c;
@@ -558,7 +558,7 @@
       <span class="eyebrow"><span class="dot"></span>For Hyprland &amp; Caelestia</span>
       <h1 class="headline">Your wallpapers,<br><span class="grad">actually organized.</span></h1>
       <p class="subhead">
-        LiveWall is a fast, self-hosted wallpaper library for Hyprland — tags,
+        LiveWall is a fast, self-hosted wallpaper library for Hyprland with tags,
         favorites, search, and duplicate detection for both static images and
         real animated wallpapers, applied instantly from a global keybind.
       </p>
@@ -600,7 +600,7 @@
         <h2 class="section-title">The features caelestia-aw doesn't have</h2>
         <p class="section-sub">
           caelestia-aw already renders wallpapers beautifully. LiveWall handles
-          the part underneath — actually managing a growing collection of them.
+          the part underneath, actually managing a growing collection of them.
         </p>
       </div>
 
@@ -608,7 +608,7 @@
         <div class="feature-card">
           <div class="feature-icon">&#127991;&#65039;</div>
           <h3>Tags</h3>
-          <p>Organize your library by mood, source, or resolution — filter and browse by tag from the CLI, GUI, or picker.</p>
+          <p>Organize your library by mood, source, or resolution, then filter and browse by tag from the CLI, GUI, or picker.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">&#9733;</div>
@@ -618,7 +618,7 @@
         <div class="feature-card">
           <div class="feature-icon">&#128269;</div>
           <h3>Search</h3>
-          <p>Instant fuzzy search across names and tags — find the right wallpaper in a library of hundreds without scrolling.</p>
+          <p>Instant fuzzy search across names and tags finds the right wallpaper in a library of hundreds without scrolling.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">&#128203;</div>
@@ -628,17 +628,17 @@
         <div class="feature-card">
           <div class="feature-icon">&#127916;</div>
           <h3>Real animated wallpapers</h3>
-          <p>Genuine mp4/webm/mkv video decode via an mpv-based backend — not GIF hacks, actual video playback.</p>
+          <p>Genuine mp4/webm/mkv video decode via an mpv-based backend means actual video playback, not GIF hacks.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">&#9889;</div>
           <h3>Quick picker</h3>
-          <p><code>livewall picker</code>, bound to <strong>Super+Shift+B</strong> — a fast, tag- and favorite-aware picker for switching wallpapers without leaving your workflow.</p>
+          <p><code>livewall picker</code>, bound to <strong>Super+Shift+B</strong>, is a fast, tag- and favorite-aware picker for switching wallpapers without leaving your workflow.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">&#128267;</div>
           <h3>Battery-saver mode</h3>
-          <p>Animated wallpaper playback pauses based on real battery percentage, not just AC power state — actually saves power on a laptop.</p>
+          <p>Animated wallpaper playback pauses based on real battery percentage, not just AC power state, so it actually saves power on a laptop.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">&#128295;</div>
@@ -669,7 +669,7 @@
           <h3>Built on caelestia-aw, not around it</h3>
           <p>
             <strong>caelestia-aw</strong> is a patch that adds native animated-wallpaper
-            rendering to the Caelestia Quickshell shell. It's the engine —
+            rendering to the Caelestia Quickshell shell. It's the engine, and
             LiveWall doesn't replace it or fight with it.
           </p>
           <p>What caelestia-aw gets you: fast, native video rendering of your
@@ -677,10 +677,10 @@
           <p>What it doesn't give you is a way to actually manage a library.
             That's the whole point of LiveWall:</p>
           <ul>
-            <li><strong>A real library</strong> — every wallpaper tracked, tagged, and searchable, not just a folder of files.</li>
-            <li><strong>A TUI browser</strong> — <code>livewall gui</code> for scrolling, tagging, and favoriting visually.</li>
-            <li><strong>A quick picker</strong> — <code>livewall picker</code>, bound to a global keybind, for switching without breaking flow.</li>
-            <li><strong>One command to apply</strong> — <code>livewall apply &lt;name&gt;</code> switches the live wallpaper by library name.</li>
+            <li><strong>A real library</strong>: every wallpaper tracked, tagged, and searchable, not just a folder of files.</li>
+            <li><strong>A TUI browser</strong>, <code>livewall gui</code>, for scrolling, tagging, and favoriting visually.</li>
+            <li><strong>A quick picker</strong>, <code>livewall picker</code>, bound to a global keybind, for switching without breaking flow.</li>
+            <li><strong>One command to apply</strong>: <code>livewall apply &lt;name&gt;</code> switches the live wallpaper by library name.</li>
           </ul>
         </div>
       </div>
@@ -709,7 +709,7 @@
 git clone <span class="grad-txt">https://github.com/rustyisacat/livewall.git</span>
 cd livewall
 
-<span class="cmt"># install with uv, editable — updates apply instantly on pull</span>
+<span class="cmt"># install with uv, editable, so updates apply instantly on pull</span>
 uv tool install --editable .
 
 <span class="cmt"># the CLI, the TUI library browser, and the quick picker</span>
@@ -730,7 +730,7 @@ livewall apply <span class="grad-txt">sunset-ridge</span></pre>
     <div class="wrap">
       <div class="cta-band">
         <h2>No cloud. No subscriptions. Just your wallpapers.</h2>
-        <p>LiveWall is local file management for a personal library — not a wallpaper-download service. Everything stays on your machine.</p>
+        <p>LiveWall is local file management for a personal library, not a wallpaper-download service. Everything stays on your machine.</p>
         <a class="btn-primary" href="https://github.com/rustyisacat/livewall" target="_blank" rel="noopener">
           Star it on GitHub
         </a>
